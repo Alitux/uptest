@@ -48,3 +48,9 @@ Add:
 ```
 
 Make sure `.env` and `sites.txt` are in the same directory as the script, or adjust paths in the script.
+
+**Author:** Alitux \<alitux@disroot.org\>
+
+## License
+
+GNU General Public License v3.0. See [LICENSE](LICENSE).
